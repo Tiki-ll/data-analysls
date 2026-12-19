@@ -1,0 +1,13 @@
+# 作品集依赖清单
+# 安装：pip install -r requirements.txt
+# 说明：jieba/wordcloud 为源码包，若安装失败可用 --only-binary 跳过或单独安装
+
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+plotly>=5.15
+jieba>=0.42
+wordcloud>=1.9
+xgboost>=2.0
+shap>=0.45

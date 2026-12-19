@@ -1,0 +1,102 @@
+{
+  "best_model": "朴素贝叶斯",
+  "model_comparison": {
+    "朴素贝叶斯": {
+      "accuracy": 1.0,
+      "f1_weighted": 1.0
+    },
+    "逻辑回归": {
+      "accuracy": 1.0,
+      "f1_weighted": 1.0
+    },
+    "线性SVM": {
+      "accuracy": 1.0,
+      "f1_weighted": 1.0
+    }
+  },
+  "total_samples": 1500,
+  "num_classes": 5,
+  "test_size": 300,
+  "lda_topics": {
+    "主题1": [
+      "预测",
+      "分析师",
+      "走势",
+      "热议",
+      "网友"
+    ],
+    "主题2": [
+      "政策",
+      "调整",
+      "市场",
+      "迎来",
+      "利好"
+    ],
+    "主题3": [
+      "计算",
+      "数据中心",
+      "神经网络",
+      "程序员",
+      "驾驶"
+    ],
+    "主题4": [
+      "粉丝",
+      "导演",
+      "票房",
+      "培训",
+      "考研"
+    ],
+    "主题5": [
+      "赛季",
+      "教练",
+      "球迷",
+      "训练",
+      "比赛"
+    ]
+  },
+  "classification_report": {
+    "体育": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "娱乐": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "教育": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "科技": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "财经": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300.0
+    }
+  }
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数据科学与大数据技术 · 作品集</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- ============ 导航 ============ -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark" id="logoMark">陈奚若</span>
+        <span id="logoText">陈奚若 · 数据科学作品集</span>
+      </a>
+      <div class="nav-links">
+        <a href="#projects">项目</a>
+        <a href="#skills">技能</a>
+        <a href="#highlights">数据成果</a>
+        <a href="#about">关于</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ Hero ============ -->
+  <header class="hero" id="top">
+    <div class="hero-glow"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="badge" id="heroBadge">🎓 数据分析师</div>
+        <h1 id="heroTitle">用数据<em>洞察</em>业务<br>用算法<em>驱动</em>决策</h1>
+        <p class="hero-sub">这里收录了 4 个端到端的数据科学实战项目，覆盖<b>数据分析、机器学习、大数据工程、自然语言处理</b>四大方向。每个项目均可运行、有真实产出、附完整讲解。</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">浏览项目 ↓</a>
+          <a href="README.md" class="btn btn-ghost" target="_blank">查看说明文档</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>4</strong><span>实战项目</span></div>
+          <div class="stat"><strong>4</strong><span>技术方向</span></div>
+          <div class="stat"><strong>100%</strong><span>可运行复现</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-window">
+          <div class="code-head"><span></span><span></span><span></span><i>analysis.py</i></div>
+          <pre><code><span class="c-key">import</span> pandas <span class="c-key">as</span> pd
+<span class="c-key">from</span> sklearn <span class="c-key">import</span> model
+
+df = pd.<span class="c-fn">read_csv</span>(<span class="c-str">"data.csv"</span>)
+model.<span class="c-fn">fit</span>(X_train, y_train)
+score = model.<span class="c-fn">score</span>(X_test, y_test)
+
+<span class="c-comment"># 洞察 -> 决策 -> 价值</span>
+<span class="c-key">print</span>(<span class="c-str">"AUC:"</span>, score)</code></pre>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 项目 ============ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">PROJECTS</span>
+        <h2>精选项目</h2>
+        <p>四个方向，四个完整闭环 —— 从数据处理到价值产出</p>
+      </div>
+
+      <div class="project-grid">
+        <!-- 项目1 -->
+        <article class="project-card">
+          <div class="card-cover cover-1">
+            <span class="card-num">01</span>
+            <div class="card-icon">📊</div>
+            <div class="card-tags"><span>数据分析</span><span>可视化</span></div>
+          </div>
+          <div class="card-body">
+            <h3>电商用户行为分析与可视化看板</h3>
+            <p>清洗 3 万条行为日志，完成转化漏斗、RFM 用户分群、复购与品类分析，产出 Plotly 交互式 BI 看板。</p>
+            <div class="tech-row">
+              <span class="tech">Python</span><span class="tech">Pandas</span><span class="tech">Plotly</span><span class="tech">RFM</span>
+            </div>
+            <div class="card-metrics" data-metric="01"></div>
+            <div class="card-links">
+              <a href="projects/01-ecommerce-user-behavior/README.md" target="_blank">项目详情 →</a>
+              <a href="projects/01-ecommerce-user-behavior/output/dashboard.html" target="_blank">看板预览 →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 项目2 -->
+        <article class="project-card">
+          <div class="card-cover cover-2">
+            <span class="card-num">02</span>
+            <div class="card-icon">🤖</div>
+            <div class="card-tags"><span>机器学习</span><span>可解释性</span></div>
+          </div>
+          <div class="card-body">
+            <h3>客户流失预测机器学习模型</h3>
+            <p>电信客户流失二分类：EDA、特征工程、四模型对比（含 XGBoost）与交叉验证，用 <b>SHAP</b> 做博弈论级特征归因。</p>
+            <div class="tech-row">
+              <span class="tech">Scikit-learn</span><span class="tech">XGBoost</span><span class="tech">SHAP</span><span class="tech">ROC-AUC</span>
+            </div>
+            <div class="card-metrics" data-metric="02"></div>
+            <div class="card-links">
+              <a href="projects/02-customer-churn/README.md" target="_blank">项目详情 →</a>
+              <a href="projects/02-customer-churn/output/shap_beeswarm.png" target="_blank">SHAP图 →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 项目3 -->
+        <article class="project-card">
+          <div class="card-cover cover-3">
+            <span class="card-num">03</span>
+            <div class="card-icon">⚡</div>
+            <div class="card-tags"><span>大数据工程</span><span>Spark</span></div>
+          </div>
+          <div class="card-body">
+            <h3>基于 PySpark 的日志分析管道</h3>
+            <p>Medallion 分层架构处理 5 万条 Web 日志，Spark SQL + 窗口函数做会话分析，Gold 层 Parquet 落盘。</p>
+            <div class="tech-row">
+              <span class="tech">PySpark</span><span class="tech">Spark SQL</span><span class="tech">窗口函数</span><span class="tech">Parquet</span>
+            </div>
+            <div class="card-metrics" data-metric="03"></div>
+            <div class="card-links">
+              <a href="projects/03-spark-log-pipeline/README.md" target="_blank">项目详情 →</a>
+              <a href="projects/03-spark-log-pipeline/output/hourly.png" target="_blank">结果图表 →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 项目4 -->
+        <article class="project-card">
+          <div class="card-cover cover-4">
+            <span class="card-num">04</span>
+            <div class="card-icon">📝</div>
+            <div class="card-tags"><span>NLP</span><span>文本挖掘</span></div>
+          </div>
+          <div class="card-body">
+            <h3>中文新闻文本分类 NLP 实战</h3>
+            <p>基于<b>真实 THUCNews 数据集</b>（6000条/10类），jieba 分词 + TF-IDF，对比三模型并结合 LDA 主题发现与词云。</p>
+            <div class="tech-row">
+              <span class="tech">jieba</span><span class="tech">TF-IDF</span><span class="tech">LDA</span><span class="tech">真实数据</span>
+            </div>
+            <div class="card-metrics" data-metric="04"></div>
+            <div class="card-links">
+              <a href="projects/04-news-classification/README.md" target="_blank">项目详情 →</a>
+              <a href="projects/04-news-classification/output/real_wordcloud.png" target="_blank">词云预览 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 技能 ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">SKILLS</span>
+        <h2>技术栈</h2>
+        <p>覆盖从数据处理、建模分析到工程落地的完整链路</p>
+      </div>
+      <div class="skill-grid">
+        <div class="skill-card">
+          <div class="skill-icon" style="--c:#4F6BED">📈</div>
+          <h4>数据分析与可视化</h4>
+          <p>Pandas · NumPy · Matplotlib · Plotly · 漏斗/RFM/归因分析</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="--c:#FF7A59">🧠</div>
+          <h4>机器学习</h4>
+          <p>Scikit-learn · 特征工程 · 模型评估 · 交叉验证 · 可解释性</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="--c:#2BB673">🗄️</div>
+          <h4>大数据工程</h4>
+          <p>PySpark · Spark SQL · 窗口函数 · Medallion 架构 · Parquet</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" style="--c:#9B6BED">🔤</div>
+          <h4>自然语言处理</h4>
+          <p>jieba · TF-IDF · 文本分类 · LDA 主题模型 · 词云</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 数据成果 ============ -->
+  <section class="section" id="highlights">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">RESULTS</span>
+        <h2>数据成果</h2>
+        <p>以下数字均由项目脚本真实运行产生（读取各项目 output/metrics.json）</p>
+      </div>
+      <div class="highlight-grid" id="highlightGrid">
+        <!-- 由 JS 动态填充 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 关于 ============ -->
+  <section class="section section-alt" id="about">
+    <div class="container about-inner">
+      <div class="about-text">
+        <span class="section-tag">ABOUT</span>
+        <h2>关于这个作品集</h2>
+        <p>你好，我是 <b id="aboutName">陈奚若</b>，<span id="aboutEdu">数据科学与大数据技术专业 · 本科</span>，这里收录的四个项目均从零构建、可独立运行、附带完整 README 与面试讲解要点，体现的不只是"跑通代码"，而是<b>业务理解 → 数据处理 → 建模分析 → 价值沉淀</b>的完整能力。</p>
+        <p>项目二使用真实电信风格数据 + SHAP 可解释性，项目四接入真实 THUCNews 新闻数据集（6000 条 / 10 类，准确率 93.2%）；其余数据由固定随机种子合成，任何人 clone 后都能复现——这是数据工程规范性的体现。</p>
+        <a href="README.md" class="btn btn-primary" target="_blank">阅读完整说明 →</a>
+      </div>
+     
+    </div>
+  </section>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p id="footerName">陈奚若 · 数据科学作品集</p>
+      <p class="footer-sub" id="footerContacts"><a href="mailto:2111695354@qq.com">📧 2111695354@qq.com</a></p>
+      <p class="footer-sub">用数据说话，让价值可见 · Built with Python &amp; a lot of curiosity</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
